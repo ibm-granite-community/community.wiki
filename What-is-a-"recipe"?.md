@@ -1,5 +1,3 @@
-# What is a "Recipe"?
-
 A "cookbook" is composed of "recipes".
 In this version of the Granite Code Cookbook, a "recipe" is a Python notebook.
 
