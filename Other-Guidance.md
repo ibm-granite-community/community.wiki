@@ -1,5 +1,3 @@
-# Other Guidance
-
 - The Developer Certificate of Origin (DCO) applies to the code, documentation, and any example data provided. See community CONTRIBUTING guide [legal section][CG-legal] for more on the DCO.
 - Commits must be GPG or SSH signed. See the community CONTRIBUTING guide [signing commits section][CG-signing] for details.
 - Prefer an opinionated recipe over one that is flexible.
