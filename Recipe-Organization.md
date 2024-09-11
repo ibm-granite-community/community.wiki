@@ -7,3 +7,4 @@ This doc will cover
 - How to visualize results
 - Minimizing boilerplate
 - Save discussion for the bottom
+- Citing or reproducing relevant benchmarks scores
