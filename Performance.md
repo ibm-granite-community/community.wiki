@@ -1,5 +1,3 @@
-# Performance
-
 Where available and appropriate, cite specific relevant expectations
 and claims for quality, latency, cost, or any other relevant metrics.
 
