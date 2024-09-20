@@ -1,3 +1,7 @@
+## General Requirements
+
+For information about contributing to this repo, code of conduct guidelines, etc., see the community [CONTRIBUTING](https://github.com/ibm-granite-cookbooks/community/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/ibm-granite-cookbooks/community/blob/main/CODE_OF_CONDUCT.md) guides.
+
 ## Cooking Analogy
 
 A "cookbook" is composed of "recipes".
