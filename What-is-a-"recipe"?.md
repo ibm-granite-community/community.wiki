@@ -1,14 +1,16 @@
+## Cooking Analogy
+
 A "cookbook" is composed of "recipes".
 In this version of the Granite Code Cookbook, a "recipe" is a Python notebook.
 
 Under the implied cooking analogy, there are three key defining elements of a
 good recipe:
 
-1. It clearly states the required ingredients and tools up front
-2. It is straightforward to reproduce efficiently
-3. It results in something delicious to eat
+### 1. State ingredients up-front
 
 The "ingredients" and "tools" of the first point mean the data and software at hand.
+
+### 2. Straightforward to Reproduce Efficiently
 
 The second point is straightforward to map into the technical space:
 The reader should be able to run the cells of the notebook sequentially
@@ -16,20 +18,14 @@ and the same result as what was published in the original notebook.
 Our objective is to make these recipes reproducible in 15 minutes or less.
 This may inform the decisions about recipe granularity.
 
+### 3. Result in something delicious to eat
+
 The third point is more subtle, and is what sets this kind of writing apart.
 In a technical sense, "something delicious to eat" means a system
 that demonstrates useful functionality in such a way that it sets the
 reader on the path to adopting it in their environment.  It clearly articulate the business value achieved by the resulting system.
 
-For a "text to sql" recipe, for instance, the recipe should:
-
-- State at a high level how a "text to sql" capability could create "business value", and therefore be worth the investment.
-- Provide example schema
-- Provide example data
-- Provide example natural language queries
-- Show the expected resulting SQL
-- Provide enough code to walk through the whole process
-- Remind or show the reader how to obtain the schema and execute the query.
+## Other Guidelines
 
 For recipe authors with strong familiarity with a specific capability or tool,
 the first inclination may be to write a recipe oriented around the tool.
@@ -44,6 +40,18 @@ Others may illustrate useful agentic workflows.
 A "cookbook" is not intended to be a comprehensive guide to all
 issues that may arise during development with Granite Code.
 Recipes will link to helpful external resources on topics including: distributed systems, UI, design, AI/ML theory, metrics, etc.
+
+### Example
+
+For a "text to sql" recipe, for instance, the recipe should:
+
+- State at a high level how a "text to sql" capability could create "business value", and therefore be worth the investment.
+- Provide example schema
+- Provide example data
+- Provide example natural language queries
+- Show the expected resulting SQL
+- Provide enough code to walk through the whole process
+- Remind or show the reader how to obtain the schema and execute the query.
 
 ## Exceptions
 
