@@ -80,6 +80,6 @@ The common element of all the recipes in this Cookbook is either direct usage of
 
 ## GitHub details
 
-- The Developer Certificate of Origin (DCO) applies to the code, documentation, and any example data provided. See community CONTRIBUTING guide [legal section][CG-legal] for more on the DCO.
-- Commits must be GPG or SSH signed. See the community CONTRIBUTING guide [signing commits section][CG-signing] for details.
+- The Developer Certificate of Origin (DCO) applies to the code, documentation, and any example data provided. See community CONTRIBUTING guide [legal section](https://github.com/ibm-granite-cookbooks/community/blob/main/CONTRIBUTING.md#legal) for more on the DCO.
+- Commits must be GPG or SSH signed. See the community CONTRIBUTING guide [signing commits section](https://github.com/ibm-granite-cookbooks/community/blob/main/CONTRIBUTING.md#signing-commits) for details.
 - The `ibm-granite-community` org does not host OSS "code" other than what is directly visible in the recipes and simple utility functions.
