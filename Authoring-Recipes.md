@@ -41,6 +41,13 @@ A "cookbook" is not intended to be a comprehensive guide to all
 issues that may arise during development with Granite Code.
 Recipes will link to helpful external resources on topics including: distributed systems, UI, design, AI/ML theory, metrics, etc.
 
+
+- Prefer an opinionated recipe over one that is flexible.
+- With that said, sometimes offering examples from multiple domains (eg for "text to sql") can be helpful.  If that brings too much complexity, split into smaller recipes.
+- Keep in mind a specific user persona when writing a recipe.  Rather than writing for a general audience, can you imagine that one specific user would find the recipe valuable from beginning to end?
+- Take an iterative approach to the development of this Cookbook.
+- Expect that over time, recipes will be split, merged, made uniform, deprecated, replace, or deleted.
+
 ### Example
 
 For a "text to sql" recipe, for instance, the recipe should:
@@ -66,3 +73,9 @@ Relating to Granite Code, these might include:
 ## Granite Models
 
 The common element of all the recipes in this Cookbook is either direct usage of a Granite model, or strong relevance to those models.
+
+## GitHub details
+
+- The Developer Certificate of Origin (DCO) applies to the code, documentation, and any example data provided. See community CONTRIBUTING guide [legal section][CG-legal] for more on the DCO.
+- Commits must be GPG or SSH signed. See the community CONTRIBUTING guide [signing commits section][CG-signing] for details.
+- The `ibm-granite-community` org does not host OSS "code" other than what is directly visible in the recipes and simple utility functions.
