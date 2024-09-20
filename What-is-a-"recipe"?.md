@@ -10,7 +10,7 @@ good recipe:
 
 The "ingredients" and "tools" of the first point mean the data and software at hand.
 
-### 2. Straightforward to Reproduce Efficiently
+### 2. Be straightforward to reproduce efficiently
 
 The second point is straightforward to map into the technical space:
 The reader should be able to run the cells of the notebook sequentially
