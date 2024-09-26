@@ -47,7 +47,7 @@ Also consider the implications of the DCO requirement of commits.  As noted belo
 In many cases the data is larger than something we'd want to manage in a Cookbook repository, or the the data cannot be made
 available under the CDLA Permissive 2.0 license in the Cookbook repository.
 
-In those cases, the recipe should obtain (download) the data during the execution of the notebook
+In those cases, the recipe should obtain (download) the data during the execution of the notebook.
 Be careful state any login requirements at the top of the recipe
 Ideally the data can be obtained from a public source without authentication.
 
