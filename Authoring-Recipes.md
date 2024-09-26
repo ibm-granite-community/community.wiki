@@ -48,7 +48,7 @@ In many cases the data is larger than something we'd want to manage in a Cookboo
 available under the CDLA Permissive 2.0 license in the Cookbook repository.
 
 In those cases, the recipe should obtain (download) the data during the execution of the notebook.
-Be careful state any login requirements at the top of the recipe
+Be careful to state any login requirements at the top of the recipe
 Ideally the data can be obtained from a public source without authentication.
 
 Finally, also consider the testability of the download.
