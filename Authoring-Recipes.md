@@ -29,6 +29,36 @@ In a technical sense, "something delicious to eat" means a system
 that demonstrates useful functionality in such a way that it sets the
 reader on the path to adopting it in their environment.  It clearly articulate the business value achieved by the resulting system.
 
+## Example Data
+
+Many recipes must provide example data.  This can either be data committed alongside the recipe, or downloaded during recipe execution.
+
+### Checking In Example Data
+
+Checking in the data has the advantage of eliminating a moving part from the recipe.  Not only might a referenced server disappear, but the
+data might change expectedly.
+
+If the data is "small" (under 1 MB), and if the data can be committed to a cookbook repository and made available under the 
+CDLA Permissive 2.0 license (see [Licenses](https://github.com/ibm-granite-community/community/wiki/Licenses) page) then this is a good option.
+Also consider the implications of the DCO requirement of commits.  As noted below, see the [legal section](https://github.com/ibm-granite-cookbooks/community/blob/main/CONTRIBUTING.md#legal) of the community CONTRIBUTING guide.
+
+### Downloading Example Data
+
+In many cases the data is larger than something we'd want to manage in a Cookbook repository, or the the data cannot be made
+available under the CDLA Permissive 2.0 license in the Cookbook repository.
+
+In those cases, the recipe should obtain (download) the data during the execution of the notebook
+Be careful state any login requirements at the top of the recipe
+Ideally the data can be obtained from a public source without authentication.
+
+Finally, also consider the testability of the download.
+Recipe notebooks are executed automatically as a quality gate on pull requests.
+This means that all data downloads should work unassisted/headless.
+If this is not possible, consider using a flag (defaulting to true) to indicate to the recipe that it is running
+as an automated test.
+In that case, the recipe could take an alternate path to use some smaller, stand-in dataset that is committed to the Cookbook repository.
+
+
 ## Other Guidelines
 
 For recipe authors with strong familiarity with a specific capability or tool,
