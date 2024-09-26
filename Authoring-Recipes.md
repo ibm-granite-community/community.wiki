@@ -38,7 +38,7 @@ Many recipes must provide example data.  This can either be data committed along
 Checking in the data has the advantage of eliminating a moving part from the recipe.  Not only might a referenced server disappear, but the
 data might change expectedly.
 
-If the data is "small" (under 1 MB), and if the data can be committed to a cookbook repository and made available under the 
+If the data is "small" (under 100 KB), and if the data can be committed to a cookbook repository and made available under the 
 CDLA Permissive 2.0 license (see [Licenses](https://github.com/ibm-granite-community/community/wiki/Licenses) page) then this is a good option.
 Also consider the implications of the DCO requirement of commits.  As noted below, see the [legal section](https://github.com/ibm-granite-cookbooks/community/blob/main/CONTRIBUTING.md#legal) of the community CONTRIBUTING guide.
 
