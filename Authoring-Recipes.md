@@ -29,6 +29,20 @@ In a technical sense, "something delicious to eat" means a system
 that demonstrates useful functionality in such a way that it sets the
 reader on the path to adopting it in their environment.  It clearly articulate the business value achieved by the resulting system.
 
+## Style Guide
+
+### Clear Outputs
+
+In general, cell outputs should not be checked in with the recipe notebook. You can clear outputs while in Jupyter notebook.
+
+Execution counts (`execution_count` in the notebook json) should be nulled out as well. This can be done by clearing outputs using a fresh (just-restarted) kernel.
+
+Each cookbook repository has a git [pre-commit hook](https://github.com/ibm-granite-community/granite-code-cookbook/blob/main/.pre-commit-config.yaml) called `nbstripout` that will clear the notebook cell outputs and execution counts for you upon commit. You can activate this for a given repository by running `pre-commit install` in the root directory of the cloned repo. 
+
+Once activated, the `nbstripout` hook will clear outputs from each staged notebook and write the modified notebook over your working copy. Your commit will fail if there are staged files with uncleared outputs, but you can `git add` the modified files, then re-issue the commit, and the hook will pass.
+
+Use `pre-commit uninstall` to deactive all pre-commit hooks, or `git commit --no-verify` to bypass them during commit.
+
 ## Example Data
 
 Many recipes must provide example data.  This can either be data committed alongside the recipe, or downloaded during recipe execution.
