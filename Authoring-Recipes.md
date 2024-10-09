@@ -27,7 +27,8 @@ This may inform the decisions about recipe granularity.
 The third point is more subtle, and is what sets this kind of writing apart.
 In a technical sense, "something delicious to eat" means a system
 that demonstrates useful functionality in such a way that it sets the
-reader on the path to adopting it in their environment.  It clearly articulate the business value achieved by the resulting system.
+reader on the path to adopting it in their environment.
+It clearly articulates the business value achieved by the resulting system.
 
 ## Style Guide
 
