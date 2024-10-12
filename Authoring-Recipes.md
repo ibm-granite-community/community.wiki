@@ -11,7 +11,7 @@ For information about contributing to this repo, code of conduct guidelines, etc
 - Test that it works in Google Colab.  Colab instances run their own version of python and have a set of packages already installed, so this can be non-trivial.
 - Test that it works locally with a fresh python `venv`
 - Write it in such a way that its LLM platform can be changed easily.  For the time being, that means use LangChain.  Currently it also means doing `!pip install git+https://github.com/ibm-granite-community/granite-kitchen`
-- Follow the guidance below for example data.
+- Follow the [guidance below](#example-data) for example data.
 - Include a link to the recipe in the ToC in the `README.md` file in the root of the repo.
 - Include a Colab button after that link.
 
