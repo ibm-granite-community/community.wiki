@@ -45,6 +45,10 @@ It clearly articulates the business value achieved by the resulting system.
 
 ## Style Guide
 
+The basic case is a list of python cells, each of which has a markdown cell preceding it.  The markdown cells should begin with an imperative phrase (a command), and some description of what and how the following python does, and how it fits in to the overall flow.
+
+Longer docs may need multiple sections.  In that case, the section name should be a gerund phrase at an H2 level (`##`), with commands as imperative phrases at H3 (`###`).
+
 ### Clear Outputs
 
 In general, cell outputs should not be checked in with the recipe notebook. You can clear outputs while in Jupyter notebook.
