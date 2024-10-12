@@ -4,15 +4,15 @@ For information about contributing to this repo, code of conduct guidelines, etc
 
 ## Checklist
 
-- Sign your commits
-- Sign off on your commits
-- Add the recipe to automated testing by editing `.github/workflows/*.yaml` and `.github/notebook_lists/*.txt`
-- Test that it works in Google Colab.  Colab instances run its own version of python and have a set of packages already installed, so this can be non-trivial.
+- [Sign your commits](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#signing-commits) (See also [GitHub details](#gitHub-details) below.)
+- [Sign off on your commits](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#developer-certificate-of-origin-1) (See also [GitHub details](#gitHub-details) below.)
+- Add the recipe to automated testing by editing `.github/workflows/*.yaml` and `.github/notebook_lists/*.txt` in the repo.
+- Test that it works in Google Colab.  Colab instances run their own version of python and have a set of packages already installed, so this can be non-trivial.
 - Test that it works locally with a fresh python `venv`
 - Write it in such a way that its LLM platform can be changed easily.  For the time being, that means use LangChain.  Currently it also means doing `!pip install git+https://github.com/ibm-granite-community/granite-kitchen`
-- Follow guidance for example data (below)
+- Follow the guidance below for example data.
 - Include a link to the recipe in the ToC in the `README.md` file in the root of the repo.
-- Include a Colab button after the link
+- Include a Colab button after that link.
 
 ## Cooking Analogy
 
@@ -50,7 +50,7 @@ In general, cell outputs should not be checked in with the recipe notebook. You 
 
 Execution counts (`execution_count` in the notebook json) should be nulled out as well. This can be done by clearing outputs using a fresh (just-restarted) kernel.
 
-Each cookbook repository has a git [pre-commit hook](https://github.com/ibm-granite-community/granite-code-cookbook/blob/main/.pre-commit-config.yaml) called `nbstripout` that will clear the notebook cell outputs and execution counts for you upon commit. You can activate this for a given repository by running `pre-commit install` in the root directory of the cloned repo. 
+Each cookbook repository has a git [pre-commit hook](https://github.com/ibm-granite-community/granite-code-cookbook/blob/main/.pre-commit-config.yaml) called `nbstripout` that will clear the notebook cell outputs and execution counts for you upon commit. You can activate this for a given repository by running `pre-commit install` in the root directory of the cloned repo. (You might need to install it first: `pip install pre-commit`.)
 
 Once activated, the `nbstripout` hook will clear outputs from each staged notebook and write the modified notebook over your working copy. Your commit will fail if there are staged files with uncleared outputs, but you can `git add` the modified files, then re-issue the commit, and the hook will pass.
 
@@ -62,8 +62,7 @@ Many recipes must provide example data.  This can either be data committed along
 
 ### Checking In Example Data
 
-Checking in the data has the advantage of eliminating a moving part from the recipe.  Not only might a referenced server disappear, but the
-data might change unexpectedly.
+Checking in the data has the advantage of eliminating a moving part from the recipe.  Not only might a referenced server disappear, but the data might change unexpectedly.
 
 If the data is "small" (under 100 KB), and if the data can be committed to a cookbook repository and made available under the 
 CDLA Permissive 2.0 license (see [Licenses](https://github.com/ibm-granite-community/community/wiki/Licenses) page) then this is a good option.
@@ -104,16 +103,16 @@ Recipes will link to helpful external resources on topics including: distributed
 
 
 - Prefer an opinionated recipe over one that is flexible.
-- With that said, sometimes offering examples from multiple domains (eg for "text to sql") can be helpful.  If that brings too much complexity, split into smaller recipes.
+- With that said, sometimes offering examples from multiple domains (e.g., for "text to SQL") can be helpful.  If that brings too much complexity, split into smaller recipes.
 - Keep in mind a specific user persona when writing a recipe.  Rather than writing for a general audience, can you imagine that one specific user would find the recipe valuable from beginning to end?
-- Take an iterative approach to the development of this Cookbook.
-- Expect that over time, recipes will be split, merged, made uniform, deprecated, replace, or deleted.
+- Take an iterative approach to the development of this cookbook.
+- Expect that over time, recipes will be split, merged, made uniform, deprecated, replaced, or deleted.
 
 ### Example
 
-For a "text to sql" recipe, for instance, the recipe should:
+For a "text to SQL" recipe, for instance, the recipe should:
 
-- State at a high level how a "text to sql" capability could create "business value", and therefore be worth the investment.
+- State at a high level how a "text to SQL" capability could create "business value", and therefore be worth the investment.
 - Provide example schema
 - Provide example data
 - Provide example natural language queries
@@ -123,7 +122,7 @@ For a "text to sql" recipe, for instance, the recipe should:
 
 ## Exceptions
 
-While the majority of the content in the Granite Code Cookbook
+While the majority of the content in the Granite cookbooks
 should be "recipes", there will be a need for other kinds of exposition.
 
 Relating to Granite Code, these might include:
@@ -133,7 +132,7 @@ Relating to Granite Code, these might include:
 
 ## Granite Models
 
-The common element of all the recipes in this Cookbook is either direct usage of a Granite model, or strong relevance to those models.
+The common element of all the recipes in the cookbooks is either direct usage of a Granite model, or strong relevance to those models.
 
 ## GitHub details
 
