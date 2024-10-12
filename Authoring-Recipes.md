@@ -120,16 +120,6 @@ For a "text to SQL" recipe, for instance, the recipe should:
 - Provide enough code to walk through the whole process
 - Remind or show the reader how to obtain the schema and execute the query.
 
-## Exceptions
-
-While the majority of the content in the Granite cookbooks
-should be "recipes", there will be a need for other kinds of exposition.
-
-Relating to Granite Code, these might include:
-
-- Generally useful VS Code plugins
-- Application frameworks such as LangChain (and LangServe, LangGraph, ...) and LlamaIndex
-
 ## Granite Models
 
 The common element of all the recipes in the cookbooks is either direct usage of a Granite model, or strong relevance to those models.
