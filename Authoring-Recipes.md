@@ -2,6 +2,18 @@
 
 For information about contributing to this repo, code of conduct guidelines, etc., see the community [CONTRIBUTING](https://github.com/ibm-granite-cookbooks/community/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/ibm-granite-cookbooks/community/blob/main/CODE_OF_CONDUCT.md) guides.
 
+## Checklist
+
+- Sign your commits
+- Sign off on your commits
+- Add the recipe to automated testing by editing `.github/workflows/*.yaml` and `.github/notebook_lists/*.txt`
+- Test that it works in Google Colab.  Colab instances run its own version of python and have a set of packages already installed, so this can be non-trivial.
+- Test that it works locally with a fresh python `venv`
+- Write it in such a way that its LLM platform can be changed easily.  For the time being, that means use LangChain.  Currently it also means doing `!pip install git+https://github.com/ibm-granite-community/granite-kitchen`
+- Follow guidance for example data (below)
+- Include a link to the recipe in the ToC in the `README.md` file in the root of the repo.
+- Include a Colab button after the link
+
 ## Cooking Analogy
 
 A "cookbook" is composed of "recipes".
