@@ -55,17 +55,17 @@ In general, cell outputs should not be checked in with the recipe notebook. You 
 
 Execution counts (`execution_count` in the notebook json) should be nulled out as well. This can be done by clearing outputs using a fresh (just-restarted) kernel.
 
-##### Pre-commit hook
+#### Pre-commit hook
 
 Each cookbook repository has a git [pre-commit hook](https://github.com/ibm-granite-community/granite-code-cookbook/blob/main/.pre-commit-config.yaml) called `nbstripout` that will clear the notebook cell outputs and execution counts for you upon commit. You can activate this for a given repository by running `pre-commit install` in the root directory of the cloned repo. (You might need to install it first: `pip install pre-commit`.)
 
 Once activated, the `nbstripout` hook will clear outputs from each staged notebook and write the modified notebook over your working copy. Your commit will fail if there are staged files with uncleared outputs, but you can `git add` the modified files, then re-issue the commit, and the hook will pass.
 
-##### Disable or bypass pre-commit hook
+#### Disable or bypass pre-commit hook
 
 Use `pre-commit uninstall` to deactive all pre-commit hooks, or `git commit --no-verify` to bypass them during commit.
 
-##### Keep some outputs.
+#### Keep some outputs.
 
 To keep outputs on individual cells, set the `keep_output` tag on the cell metadata. You can edit the cell metadata by selecting "Edit Metadata" on the Cell Toolbar, or by opening the notebook in a text editor and editing the json directly. The tag should look like this:
 ```
