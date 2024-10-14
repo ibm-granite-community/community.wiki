@@ -7,7 +7,7 @@ For information about contributing to this repo, code of conduct guidelines, etc
 - [Sign your commits](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#signing-commits) (See also [GitHub details](#gitHub-details) below.)
 - [Sign off on your commits](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#developer-certificate-of-origin-1) (See also [GitHub details](#gitHub-details) below.)
 - [Clear notebook outputs](#clear-outputs)
-- Add the recipe to automated testing by editing `.github/workflows/*.yaml` and `.github/notebook_lists/*.txt` in the repo.
+- Add the recipe to [automated testing](https://github.com/ibm-granite-community/community/wiki/Automated-Validation)
 - Test that it works in Google Colab.  Colab instances run their own version of python and have a set of packages already installed, so this can be non-trivial.
 - Test that it works locally with a fresh python `venv`
 - Write it in such a way that its LLM platform can be changed easily.  For the time being, that means use LangChain.  Currently it also means doing `!pip install git+https://github.com/ibm-granite-community/granite-kitchen`
