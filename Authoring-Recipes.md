@@ -65,7 +65,7 @@ Once activated, the `nbstripout` hook will clear outputs from each staged notebo
 
 Use `pre-commit uninstall` to deactive all pre-commit hooks, or `git commit --no-verify` to bypass them during commit.
 
-#### Keep some outputs.
+#### Keep some outputs
 
 To keep outputs on individual cells, set the `keep_output` tag on the cell metadata. You can edit the cell metadata by selecting "Edit Metadata" on the Cell Toolbar, or by opening the notebook in a text editor and editing the json directly. The tag should look like this:
 ```
