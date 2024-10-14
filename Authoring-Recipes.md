@@ -4,8 +4,8 @@ For information about contributing to this repo, code of conduct guidelines, etc
 
 ## Checklist
 
-- [Sign your commits](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#signing-commits) (See also [GitHub details](#gitHub-details) below.)
-- [Sign off on your commits](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#developer-certificate-of-origin-1) (See also [GitHub details](#gitHub-details) below.)
+- [Commits must be GPG or SSH signed](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#signing-commits)
+- The Developer Certificate of Origin (DCO) applies to the code, documentation, and any example data provided.  [Sign off on your commits](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#developer-certificate-of-origin-1)
 - [Clear notebook outputs](#clear-outputs)
 - Add the recipe to [automated testing](https://github.com/ibm-granite-community/community/wiki/Automated-Validation)
 - Test that it works in Google Colab.  Colab instances run their own version of python and have a set of packages already installed, so this can be non-trivial.
