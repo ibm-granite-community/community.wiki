@@ -10,7 +10,8 @@ For information about contributing to this repo, code of conduct guidelines, etc
 - Add the recipe to [automated testing](https://github.com/ibm-granite-community/community/wiki/Automated-Validation)
 - Test that it works in Google Colab (Python 3.10.12).  Colab instances run their own version of python and have a set of packages already installed, so this can be non-trivial.
 - Test that it works locally with a fresh python `venv`
-- Write it in such a way that its LLM platform can be changed easily.  For the time being, that means use LangChain.  Currently it also means doing `!pip install git+https://github.com/ibm-granite-community/granite-kitchen`
+- Write it in such a way that its LLM platform can be changed easily.  For the time being, that means use LangChain and `pip install langchain`.
+- Currently it also means doing `!pip install git+https://github.com/ibm-granite-community/utils` to get `get_env_var`, which is the method used to standardize access to secrets in environment variables, colab secrets, ide env files, and lastly stdin.
 - Follow the [guidance below](#example-data) for example data.
 - Include a link to the recipe in the ToC in the `README.md` file in the root of the repo.
 - Include a Colab button after that link.
