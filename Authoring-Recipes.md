@@ -4,17 +4,7 @@ For information about contributing to this repo, code of conduct guidelines, etc
 
 ## Checklist
 
-- [Commits must be GPG or SSH signed](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#signing-commits)
-- The Developer Certificate of Origin (DCO) applies to the code, documentation, and any example data provided.  [Sign off on your commits](https://github.com/ibm-granite-community/community/blob/main/CONTRIBUTING.md#developer-certificate-of-origin-1)
-- [Clear notebook outputs](#clear-outputs)
-- Add the recipe to [automated testing](https://github.com/ibm-granite-community/community/wiki/Automated-Validation)
-- Test that it works in Google Colab (Python 3.10.12).  Colab instances run their own version of python and have a set of packages already installed, so this can be non-trivial.
-- Test that it works locally with a fresh python `venv`
-- Write it in such a way that its LLM platform can be changed easily.  For the time being, that means use LangChain and `pip install langchain`.
-- `pip install git+https://github.com/ibm-granite-community/utils` to get `get_env_var`, which is the method used to standardize access to secrets in environment variables, colab secrets, ide env files, and lastly stdin.
-- Follow the [guidance below](#example-data) for example data.
-- Include a link to the recipe in the ToC in the `README.md` file in the root of the repo.
-- Include a Colab button after that link.
+See the [pull request template](https://github.com/ibm-granite-community/.github/blob/main/PULL_REQUEST_TEMPLATE.md) for a thorough list of checks that should be completed before a PR will be merged.
 
 ## Cooking Analogy
 
